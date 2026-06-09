@@ -1,0 +1,20 @@
+[
+    {"id": 1, "category": "Ассортимент", "name": "План", "description": ".", "price": 35.0},
+    {"id": 2, "category": "Ассортимент", "name": "Пластилин", "description": ".", "price": 40.0},
+    {"id": 3, "category": "Ассортимент", "name": "Кекс", "description": ".", "price": 80.0},
+    {"id": 4, "category": "Ассортимент", "name": "Молли", "description": ".", "price": 25.0},
+    {"id": 5, "category": "Ассортимент", "name": "Герыч", "description": ".", "price": 70.0},
+    {"id": 6, "category": "Ассортимент", "name": "Мёд", "description": ".", "price": 60.0},
+    {"id": 7, "category": "Ассортимент", "name": "Кислота", "description": ".", "price": 30.0},
+    {"id": 8, "category": "Ассортимент", "name": "Колёса", "description": ".", "price": 20.0},
+    {"id": 9, "category": "Ассортимент", "name": "Скорость", "description": ".", "price": 25.0},
+    {"id": 10, "category": "Ассортимент", "name": "Флака", "description": ".", "price": 45.0},
+    {"id": 11, "category": "Ассортимент", "name": "Мет", "description": ".", "price": 55.0},
+    {"id": 12, "category": "Ассортимент", "name": "Мука", "description": ".", "price": 50.0},
+    {"id": 13, "category": "Ассортимент", "name": "Насыбай", "description": ".", "price": 15.0},
+
+    {"id": 14, "category": "TGK Packs", "name": "POD 1mg клубника", "description": ".", "price": 25.0},
+    {"id": 15, "category": "TGK Packs", "name": "POD 1mg ананас", "description": ".", "price": 25.0},
+    {"id": 16, "category": "TGK Packs", "name": "POD 1mg мята", "description": ".", "price": 25.0},
+    {"id": 17, "category": "TGK Packs", "name": "POD 1mg виноград", "description": ".", "price": 25.0}
+]
